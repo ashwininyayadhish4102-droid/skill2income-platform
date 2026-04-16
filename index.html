@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill2Income | Micro-Freelance Platform</title>
+    <meta name="description" content="Learn digital skills and earn through micro freelance tasks.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons for modern icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Skill<span class="highlight">2</span>Income</div>
+        <ul class="nav-links">
+            <li><a href="#" data-target="home" class="nav-btn active">Home</a></li>
+            <li><a href="#" data-target="dashboard" class="nav-btn">Dashboard</a></li>
+        </ul>
+        <button class="primary-btn pulse" data-navigate="dashboard">Start Earning</button>
+    </nav>
+
+    <main id="app-container">
+        <!-- HOME PAGE VIEW -->
+        <section id="home" class="view-section active">
+            <header class="hero">
+                <div class="hero-content">
+                    <h1>Learn Skills. Do Tasks. <br><span class="gradient-text">Earn Instantly.</span></h1>
+                    <p>The ultimate platform to bridge the gap between learning digital skills and completing micro freelance tasks to start your earning journey.</p>
+                    <div class="hero-actions">
+                        <button class="primary-btn btn-large" data-navigate="dashboard">Go to Dashboard <ion-icon name="arrow-forward-outline"></ion-icon></button>
+                        <button class="secondary-btn btn-large">Explore Skills</button>
+                    </div>
+                </div>
+                
+                <div class="hero-graphics">
+                   <div class="glass-card floating-card-1">
+                       <ion-icon name="code-slash-outline"></ion-icon>
+                       <span>Learn HTML/CSS</span>
+                   </div>
+                   <div class="glass-card floating-card-2">
+                       <ion-icon name="wallet-outline"></ion-icon>
+                       <span>+$15.00 Earned</span>
+                   </div>
+                   <div class="glass-card floating-card-3">
+                        <ion-icon name="rocket-outline"></ion-icon>
+                        <span>Micro Task Completed</span>
+                   </div>
+                   <div class="glow-orb orb-1"></div>
+                   <div class="glow-orb orb-2"></div>
+                </div>
+            </header>
+            
+            <section class="features">
+                <div class="feature-card glass-panel">
+                    <div class="icon-wrapper"><ion-icon name="book-outline"></ion-icon></div>
+                    <h3>Learn Digital Skills</h3>
+                    <p>Access bite-sized courses on web dev, design, SEO, and more. Upskill yourself every day with curated paths.</p>
+                </div>
+                <div class="feature-card glass-panel">
+                    <div class="icon-wrapper"><ion-icon name="briefcase-outline"></ion-icon></div>
+                    <h3>Micro Freelance Tasks</h3>
+                    <p>Apply your newly learned skills to small real-world tasks and start earning immediately without long proposals.</p>
+                </div>
+                <div class="feature-card glass-panel">
+                    <div class="icon-wrapper"><ion-icon name="trending-up-outline"></ion-icon></div>
+                    <h3>Track Growth</h3>
+                    <p>Monitor your learning progress and earnings in a sleek, comprehensive dashboard tailored for your journey.</p>
+                </div>
+            </section>
+        </section>
+
+        <!-- DASHBOARD VIEW -->
+        <section id="dashboard" class="view-section">
+            <div class="dashboard-grid">
+                <div class="dash-sidebar glass-panel">
+                    <div class="profile-summary">
+                        <div class="avatar"></div>
+                        <h4>Alex Walker</h4>
+                        <span class="badge">Level 3 Earner</span>
+                    </div>
+                    <ul class="side-menu">
+                        <li class="active"><ion-icon name="grid-outline"></ion-icon> Overview</li>
+                        <li><ion-icon name="cash-outline"></ion-icon> Earnings</li>
+                        <li><ion-icon name="book-outline"></ion-icon> My Skills</li>
+                        <li><ion-icon name="list-outline"></ion-icon> Tasks</li>
+                        <li><ion-icon name="settings-outline"></ion-icon> Settings</li>
+                    </ul>
+                </div>
+                
+                <div class="dash-main">
+                    <div class="top-stats">
+                        <div class="stat-card glass-panel">
+                            <p class="stat-label">Total Earnings</p>
+                            <h2>$425.50</h2>
+                            <span class="trend positive"><ion-icon name="arrow-up-outline"></ion-icon> 12% this week</span>
+                        </div>
+                        <div class="stat-card glass-panel">
+                            <p class="stat-label">Tasks Completed</p>
+                            <h2>34</h2>
+                            <span class="trend positive"><ion-icon name="arrow-up-outline"></ion-icon> 5 this week</span>
+                        </div>
+                        <div class="stat-card glass-panel">
+                            <p class="stat-label">Skill Points</p>
+                            <h2>1,250</h2>
+                            <span class="trend neutral">Keep learning!</span>
+                        </div>
+                    </div>
+
+                    <div class="dash-content-grid">
+                        <div class="recent-tasks glass-panel">
+                            <h3>Available Micro Tasks</h3>
+                            <div class="task-list">
+                                <div class="task-item">
+                                    <div class="task-info">
+                                        <h4>Fix CSS layout flexbox issue</h4>
+                                        <p>Client: TechCorp • Est. 30 mins</p>
+                                    </div>
+                                    <div class="task-reward">
+                                        <span>$15</span>
+                                        <button class="primary-btn btn-small">Accept</button>
+                                    </div>
+                                </div>
+                                <div class="task-item">
+                                    <div class="task-info">
+                                        <h4>Translate short tech blurb</h4>
+                                        <p>Client: GlobalNet • Est. 15 mins</p>
+                                    </div>
+                                    <div class="task-reward">
+                                        <span>$8</span>
+                                        <button class="primary-btn btn-small">Accept</button>
+                                    </div>
+                                </div>
+                                <div class="task-item">
+                                    <div class="task-info">
+                                        <h4>Design intro banner using Figma</h4>
+                                        <p>Client: StartupInc • Est. 45 mins</p>
+                                    </div>
+                                    <div class="task-reward">
+                                        <span>$25</span>
+                                        <button class="primary-btn btn-small">Accept</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="learning-path glass-panel">
+                            <h3>Your Learning Growth</h3>
+                            <div class="growth-chart-mock">
+                                <div class="bar-col">
+                                  <div class="bar" style="height: 40%"></div>
+                                  <span>Mon</span>
+                                </div>
+                                <div class="bar-col">
+                                  <div class="bar" style="height: 60%"></div>
+                                  <span>Tue</span>
+                                </div>
+                                <div class="bar-col">
+                                  <div class="bar pulse-bar" style="height: 90%"></div>
+                                  <span>Wed</span>
+                                </div>
+                                <div class="bar-col">
+                                  <div class="bar" style="height: 50%"></div>
+                                  <span>Thu</span>
+                                </div>
+                                <div class="bar-col">
+                                  <div class="bar" style="height: 80%"></div>
+                                  <span>Fri</span>
+                                </div>
+                            </div>
+                            <div class="next-skill">
+                                <strong>Up Next:</strong> Modern UI/UX Principles
+                                <button class="secondary-btn btn-small">Start Lesson</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
